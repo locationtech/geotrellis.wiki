@@ -1,3 +1,5 @@
+The following is what we imagine would go in a good application.  Because the project is in Scala, we'll be looking to see if you have Scala experience.  Don't let the application get in the way of applying, though!  And feel free to send us any questions you might have.
+
 **Contact Information**
 
 * Name
