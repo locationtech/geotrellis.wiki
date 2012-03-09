@@ -25,3 +25,5 @@ Map Algebra (http://en.wikipedia.org/wiki/Map_algebra) is widely used in GIS in 
 
 **Requirements**: Scala, some familiarity with parsing
 
+### Generate 3D raster images
+This project would be to create an operation that can generate 3D visualizations of a raster.  The output would be a normal image (e.g. png) from a particular viewpoint.  Optionally, SVG generation or WebGL might be alternate approaches to allow quick client-side control of the viewpoint.
