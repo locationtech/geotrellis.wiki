@@ -1,6 +1,6 @@
-The ARG (Azavea Raster Graphics) format is a very simple way to encode raster data.
+The ARG (Azavea Raster Graphics) format is a simple way to encode raster data.
 
-### Overview
+## Overview
 
 A raster encoded in ARG comprises two files: foo.json and foo.arg. The JSON file contains all metadata about the raster, including name, data type, resolution, and the geographic extent. The ARG file contains the actual raster data (a two-dimension grid of numbers). It's important to know that both files are required.
 
@@ -62,3 +62,13 @@ The `datatype` parameter communicates the width (in bytes) of each cell, as well
 
  </tbody>
 </table>
+
+## Data
+
+The ARG file contains every cell value, starting with the upper-left cell (Northwest corner) and ending with the lower-right cell (Southeast corner). Notice that this is different than how the geographic extent is represented.
+
+There is no header information in an ARG file, and no form of compression. Each cell uses the same amount of space, so the total size of an ARG file is always equal to the number of cells times the size of each cell. For example, a 40x40 raster will have 1600 cells, so at 4 bytes per cell will use 1600 x 4 = 6400 bytes of space, or 6.4K.
+
+Sometimes this kind of file is called a "raw file".
+
+All data is stored in network byte order (big-endian). That is, a 32-bit integer with the value 1 would be `0x00000001`.
