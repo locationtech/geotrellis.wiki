@@ -43,11 +43,13 @@ The `datatype` parameter communicates the width (in bytes) of each cell, as well
  <tr><td>int16</td><td>2</td><td>yes</td><td>-32,767</td><td>32,767</td><td>-32,767</td></tr>
  <tr><td>int32</td><td>4</td><td>yes</td><td>-2<sup>31</sup>+1</td><td>2<sup>31</sup>-1</td><td>-2<sup>31</sup></td></tr>
  <tr><td>int64</td><td>8</td><td>yes</td><td>-2<sup>63</sup>+1</td><td>2<sup>63</sup>-1</td><td>-2<sup>63</sup></td></tr>
+ <tr></tr>
 
  <tr><td>uint8</td><td>1</td><td>no</td><td>0</td><td>254</td><td>255</td></tr>
  <tr><td>uint16</td><td>2</td><td>no</td><td>0</td><td>65,534</td><td>65,535</td></tr>
  <tr><td>uint32</td><td>4</td><td>no</td><td>0</td><td>2<sup>32</sup>-1</td><td>-2<sup>31</sup></td></tr>
  <tr><td>uint64</td><td>8</td><td>no</td><td>0</td><td>2<sup>64</sup>-1</td><td>-2<sup>63</sup></td></tr>
+ <tr></tr>
 
  <tr><td>float32</td><td>1</td><td>yes</td><td>-10<sup>38.5</sup></td><td>10<sup>38.5</sup></td><td>NaN</td></tr>
  <tr><td>float64</td><td>2</td><td>yes</td><td>-10<sup>308.2</sup></td><td>10<sup>308.2</sup></td><td>NaN</td><td></tr>
