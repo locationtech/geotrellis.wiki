@@ -1,0 +1,47 @@
+The ARG (Azavea Raster Graphics) format is a very simple way to encode raster data.
+
+### Overview
+
+A raster encoded in ARG comprises two files: foo.json and foo.arg. The JSON file contains all metadata about the raster, including name, data type, resolution, and the geographic extent. The ARG file contains the actual raster data (a two-dimension grid of numbers). It's important to know that both files are required.
+
+### Metadata
+
+Here is a sample JSON metadata file. Every key seen here is required. Other keys are allowed but will be ignored.
+
+    {
+     "layer": "philly rainfall",
+     "type": "arg",
+     "datatype": "int8",
+     "xmin": -8507736.525864778,
+     "ymin": 4847928.144104313,
+     "xmax": -8457736.525864778,
+     "ymax": 4897928.144104313,
+     "cellwidth": 10.0,
+     "cellheight": 10.0,
+     "rows": 5000,
+     "cols": 5000
+    }
+
+The `layer` key provides the name of the raster as a string. The `type` must be set to `arg` and `datatype` must be one of the following:
+
+<table>
+ <thead>
+ <tr><td>datatype</td><td>bytes per cell</td><td>signed?</td><td>min</td><td>max</td><td>no data</td></tr>
+ </thead>
+ <tbody>
+ <tr><td>int8</td><td>1</td><td>yes</td><td>-127</td><td>127</td><td>-128</td></tr>
+ <tr><td>int16</td><td>2</td><td>yes</td><td>-32,767</td><td>32,767</td><td>-32,767</td></tr>
+ <tr><td>int32</td><td>4</td><td>yes</td><td>-2<sup>31</sup>+1</td><td>2<sup>31</sup>-1</td><td>-2<sup>31</sup></td></tr>
+ <tr><td>int64</td><td>8</td><td>yes</td><td>-2<sup>63</sup>+1</td><td>2<sup>63</sup>-1</td><td>-2<sup>63</sup></td></tr>
+
+ <tr><td>uint8</td><td>1</td><td>no</td><td>0</td><td>254</td><td>255</td></tr>
+ <tr><td>uint16</td><td>2</td><td>no</td><td>0</td><td>65,534</td><td>65,535</td></tr>
+ <tr><td>uint32</td><td>4</td><td>no</td><td>0</td><td>2<sup>32</sup>-1</td><td>-2<sup>31</sup></td></tr>
+ <tr><td>uint64</td><td>8</td><td>no</td><td>0</td><td>2<sup>64</sup>-1</td><td>-2<sup>63</sup></td></tr>
+
+ <tr><td>float32</td><td>1</td><td>yes</td><td>-10<sup>38.5</sup></td><td>10<sup>38.5</sup></td><td>NaN</td></tr>
+ <tr><td>float64</td><td>2</td><td>yes</td><td>-10<sup>308.2</sup></td><td>10<sup>308.2</sup></td><td>NaN</td><td></tr>
+
+
+ </tbody>
+</table>
