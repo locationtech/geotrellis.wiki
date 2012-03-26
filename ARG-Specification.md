@@ -22,7 +22,7 @@ Here is a sample JSON metadata file. Every key seen here is required. Other keys
      "cols": 5000
     }
 
-The `layer` key provides the name of the raster as a string. The `type` must be set to `arg` and `datatype` must be one of the 10 supported cell data types.
+The `layer` key provides the name of the raster as a string. The `type` must be set to `arg`.
 
 The geographic area covered by the raster is given by the points (`xmin`, `ymin`) and (`xmax`, `ymax`). `xmin` is the western edge of the raster and `ymin` is the southern edge. Together these values form the "lower left point" of the rectangle. `xmax` is the eastern edge of the raster and `ymax` is the northern edge. Together these values for the "upper right point" of the rectangle.
 
