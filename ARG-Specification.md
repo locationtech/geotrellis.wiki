@@ -8,20 +8,21 @@ A raster encoded in ARG comprises two files: foo.json and foo.arg. The JSON file
 
 Here is a sample JSON metadata file. Every key seen here is required. Other keys are allowed but will be ignored.
 
-    {
-     "layer": "philly rainfall",
-     "type": "arg",
-     "datatype": "int8",
-     "xmin": -8507736.525864778,
-     "ymin": 4847928.144104313,
-     "xmax": -8457736.525864778,
-     "ymax": 4897928.144104313,
-     "cellwidth": 10.0,
-     "cellheight": 10.0,
-     "rows": 5000,
-     "cols": 5000
-    }
-
+```javascript
+{
+  "layer": "philly rainfall",
+  "type": "arg",
+  "datatype": "int8",
+  "xmin": -8507736.525864778,
+  "ymin": 4847928.144104313,
+  "xmax": -8457736.525864778,
+  "ymax": 4897928.144104313,
+  "cellwidth": 10.0,
+  "cellheight": 10.0,
+  "rows": 5000,
+  "cols": 5000
+}
+```
 The `layer` key provides the name of the raster as a string. The `type` must be set to `arg`.
 
 The geographic area covered by the raster is given by the points (`xmin`, `ymin`) and (`xmax`, `ymax`). `xmin` is the western edge of the raster and `ymin` is the southern edge. Together these values form the "lower left point" of the rectangle. `xmax` is the eastern edge of the raster and `ymax` is the northern edge. Together these values for the "upper right point" of the rectangle.
