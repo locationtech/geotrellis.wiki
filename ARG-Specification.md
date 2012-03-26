@@ -50,7 +50,7 @@ The `datatype` parameter communicates the width (in bytes) of each cell, as well
  <tr><td>uint64</td><td>8</td><td>no</td><td>0</td><td>2<sup>64</sup>-1</td><td>-2<sup>63</sup></td></tr>
 
  <tr><td>float32</td><td>1</td><td>yes</td><td>-10<sup>38.5</sup></td><td>10<sup>38.5</sup></td><td>NaN</td></tr>
- <tr><td>float64</td><td>2</td><td>yes</td><td>-10<sup>308.2</sup></td><td>10<sup>308.2</sup></td><td>NaN</td><td></tr>
+ <tr><td>float64</td><td>2</td><td>yes</td><td>-10<sup>308.2</sup></td><td>10<sup>308.2</sup></td><td>NaN</td></tr>
 
 
  </tbody>
