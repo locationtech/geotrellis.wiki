@@ -79,56 +79,55 @@ Notice that without the accompanying JSON file there is no way to know what geog
 
 Here's a simple Python program that knows how to encode raster data into an ARG:
 
-    #!/usr/bin/env python
-    
-    import struct, sys
-    
-    # given fmt and nodata, encodes a value as bytes
-    def pack(fmt, nodata, value):
-        if value is None: value = nodata
-        return struct.pack(fmt, value)
-    
-    # packs the given values together as bytes
-    def encode(fmt, nodata, values):
-        chunks = [pack(fmt, nodata, v) for v in values]
-        return ''.join(chunks)
-    
-    # translates the bytes "\x12\x13" into "0x1213"
-    def show(s):
-        chunks = ["%02x" % ord(c) for c in s]
-        return '0x' + ''.join(chunks)
-    
-    # None means "no data"
-    tests = [
-        {'formats': [('int8', '>b', -(1<<7)),
-                     ('int16', '>h', -(1<<15)),
-                     ('int32', '>i', -(1<<31)),
-                     ('int64', '>q', -(1<<63))],
-         'data': [None, 2, -3, -4]},
-        {'formats': [('uint8', '>B', (1<<8)-1),
-                     ('uint16', '>H', (1<<16)-1),
-                     ('uint32', '>I', (1<<32)-1),
-                     ('uint64', '>Q', (1<<64)-1)],
-         'data': [None, 2, 3, 4]},
-        {'formats': [('float32', '>f', float('nan')),
-                     ('float64', '>d', float('nan'))],
-         'data': [None, 1.1, -20.02, 300.003]},
-    ]
-    
-    print "2x2 raster values:"
-    for d in tests:
-        formats = d['formats']
-        data = d['data']
-        print "  data: %r" % data
-        for (name, fmt, nodata) in formats:
-            bytes = encode(fmt, nodata, data)
-            print "  %-7s %s" % (name, show(bytes))
-        print ""
-    
-    print "nodata values:"
-    for d in tests:
-        formats = d['formats']
-        for (name, fmt, nodata) in formats:
-            nd = pack(fmt, nodata, nodata)
-            print "  %-7s %s (%s)" % (name, show(nd), nodata)
-        print ""
+```python
+#!/usr/bin/env python
+
+import struct, sys
+
+# given fmt and nodata, encodes a value as bytes
+def pack(fmt, nodata, value):
+    if value is None: value = nodata
+    return struct.pack(fmt, value)
+
+# packs the given values together as bytes
+def encode(fmt, nodata, values):
+    chunks = [pack(fmt, nodata, v) for v in values]
+    return ''.join(chunks)
+
+# translates the bytes "\x12\x13" into "0x1213"
+def show(s):
+    chunks = ["%02x" % ord(c) for c in s]
+    return '0x' + ''.join(chunks)
+
+# None means "no data"
+tests = [
+    {'formats': [('int8', '>b', -(1<<7)),
+                 ('int16', '>h', -(1<<15)),
+                 ('int32', '>i', -(1<<31)),
+                 ('int64', '>q', -(1<<63))],
+     'data': [None, 2, -3, -4]},
+    {'formats': [('uint8', '>B', (1<<8)-1),
+                 ('uint16', '>H', (1<<16)-1),
+                 ('uint32', '>I', (1<<32)-1),
+                 ('uint64', '>Q', (1<<64)-1)],
+     'data': [None, 2, 3, 4]},
+    {'formats': [('float32', '>f', float('nan')),
+                 ('float64', '>d', float('nan'))],
+     'data': [None, 1.1, -20.02, 300.003]},
+]
+
+print "2x2 raster values:"
+for d in tests:
+    print "  data: %r" % d['data']
+    for (name, fmt, nodata) in d['formats']:
+        bytes = encode(fmt, nodata, d['data'])
+        print "  %-7s %s" % (name, show(bytes))
+    print ""
+
+print "nodata values:"
+for d in tests:
+    for (name, fmt, nodata) in d['formats']:
+        nd = pack(fmt, nodata, nodata)
+        print "  %-7s %s (%s)" % (name, show(nd), nodata)
+    print ""
+```
