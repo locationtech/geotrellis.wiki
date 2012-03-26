@@ -78,7 +78,7 @@ Notice that without the accompanying JSON file there is no way to know what geog
 
 ## Examples
 
-Here's a simple Python program that knows how to encode raster data into an ARG:
+Attached is a simple Python program that knows how to encode raster data into an ARG. For each of the 10 data types, it will print out a sample raster's encoding, as well as some information about the encoding of the no data value.
 
 ```python
 #!/usr/bin/env python
