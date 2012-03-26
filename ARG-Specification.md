@@ -22,7 +22,17 @@ Here is a sample JSON metadata file. Every key seen here is required. Other keys
      "cols": 5000
     }
 
-The `layer` key provides the name of the raster as a string. The `type` must be set to `arg` and `datatype` must be one of the following:
+The `layer` key provides the name of the raster as a string. The `type` must be set to `arg` and `datatype` must be one of the 10 supported cell data types.
+
+The geographic area covered by the raster is given by the points (`xmin`, `ymin`) and (`xmax`, `ymax`). `xmin` is the western edge of the raster and `ymin` is the southern edge. Together these values form the "lower left point" of the rectangle. `xmax` is the eastern edge of the raster and `ymax` is the northern edge. Together these values for the "upper right point" of the rectangle.
+
+The coordinate system for these points is unspecified. While the web mercator projection is often used, it is not required.
+
+The resolution of the raster is provided by `cellwidth` and `cellheight`, which describe how much geographic area is covered by a single pixel's width and height, respectively. In general, these values should be the same when the output will be rendered with square pixels, although this is not enforced.
+
+Geographic values like `xmin` and `cellwidth` are interpreted as 64-bit floating point values. Thus, some slight rounding error may accumulate when doing calculations with these values. For this reason, the dimensions of the raster are also provided: the width of the raster is given in columns (`cols`) and the height of the raster is given in `rows`. Both values must be positive integers.
+
+The `datatype` parameter communicates the width (in bytes) of each cell, as well as how to interpret the value. It must be one of the following:
 
 <table>
  <thead>
