@@ -58,7 +58,7 @@ The `datatype` parameter communicates the width (in bytes) of each cell, as well
  </tbody>
 </table>
 
-There are three specific keys which are not directly used by GeoTrellis but which could be used by other clients: `epsg`, `skewx` and `skewy`.
+There are three specific keys which are not directly used by GeoTrellis but which could be used by other clients: `epsg`, `xskew` and `yskew`.
 
 The `epsg` attribute gives the coordinate system of the data. When absent, the coordinate system is assumed to be Web Mercator (i.e. "3785").
 
