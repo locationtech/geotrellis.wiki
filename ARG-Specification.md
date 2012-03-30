@@ -58,6 +58,10 @@ The `datatype` parameter communicates the width (in bytes) of each cell, as well
  </tbody>
 </table>
 
+There are three specific keys which are not directly used by GeoTrellis but which could be used by other clients: `epsg`, `skewx` and `skewy`.
+
+The `epsg` attribute gives the coordinate system of the data. When absent, the coordinate system is assumed to be Web Mercator (i.e. "3785").
+
 ## Data
 
 The ARG file contains every cell value, starting with the upper-left cell (Northwest corner) and ending with the lower-right cell (Southeast corner). Notice that this is different than how the geographic extent is represented.
