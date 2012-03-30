@@ -62,6 +62,8 @@ There are three specific keys which are not directly used by GeoTrellis but whic
 
 The `epsg` attribute gives the coordinate system of the data. When absent, the coordinate system is assumed to be Web Mercator (i.e. "3785").
 
+The `xskew` and `yskew` attributes support rotated rasters. When unspecified their values are assumed to be "0.0". GeoTrellis does not currently support rasters whose skew attributes are not zero (although they are allowed by the ARG format).
+
 ## Data
 
 The ARG file contains every cell value, starting with the upper-left cell (Northwest corner) and ending with the lower-right cell (Southeast corner). Notice that this is different than how the geographic extent is represented.
