@@ -33,16 +33,16 @@ repository.
 
 ## Why is a signed CLA required?
 
-Being able to make a clear statement about the origins of the code is very important as OpenTreeMap
+Being able to make a clear statement about the origins of the code is very important as GeoTrellis
 is adopted by large organizations that are necessarily cautious about adopting products with unknown
-origins. We would like to see OpenTreeMap used and distributed as widely as possible and in order to
+origins. We would like to see GeoTrellis used and distributed as widely as possible and in order to
 do this with confidence, we need to be sure about the origins of the code and documentation. The CLA
 ensures that once you have provided a contribution, you cannot try to withdraw permission for its use
 at a later date. People and companies can therefore use the project, confident that they will not be
 asked to stop using pieces of the code at a later date.
 
 The license agreement is a legal document in which you state you are entitled to contribute the code,
-documentation or translation to OpenTreeMap and are willing to have it used in distributions and
+documentation or translation to GeoTrellis and are willing to have it used in distributions and
 derivative works. This means that should there be any kind of legal issue in the future as to the origins
 and ownership of any particular piece of code, we will have has the necessary forms on file from the
 contributor(s) saying they were permitted to make this contribution.
@@ -74,14 +74,14 @@ incorporate the code or not is at the discretion of the project technical lead.
 
 No. This is a license agreement, not a copyright assignment. You still maintain the full copyright
 for your contributions. You are only providing a license to Azavea to distribute your code within the
-OpenTreeMap project.
+GeoTrellis project.
 
 ## What about if I do GeoTrellis development as part of my job?
 
 If any of your contributions to GeoTrellis are created as part of your employment, it may be owned
 by your employer. In that case, your employer, or somebody able to represent the company (usually
 a VP or higher) needs to sign the corporate version of the Contributor Licensing Agreement in order
-for that contribution to be accepted into OpenTreeMap. They will need to include the names of the
+for that contribution to be accepted into GeoTrellis. They will need to include the names of the
 developers (you and any others who may contribute from your employer) who are able to submit
 contributions on behalf of the employer. That list can be updated as new people are employed or
 others leave.
