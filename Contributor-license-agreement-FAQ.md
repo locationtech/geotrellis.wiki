@@ -14,9 +14,9 @@ repository.
 
 1. Download a copy of the CLA:
 
-    [Individual Contributor License Agreement](https://github.com/azavea/OpenTreeMap/blob/v1.1/OpenTreeMap-CLA-Individual.pdf?raw=true) (PDF). If you're working on GeoTrellis as an individual, this is the form you should use. 
+    [Individual Contributor License Agreement](https://github.com/azavea/geotrellis/blob/ghpages/files/2012_04_04-GeoTrellis-Open-Source-Contributor-Agreement-Individual.pdf?raw=true) (PDF). If you're working on GeoTrellis as an individual, this is the form you should use. 
 
-    [Corporate Contributor License Agreement](https://github.com/azavea/OpenTreeMap/blob/v1.1/OpenTreeMap-CLA-Corporate.pdf?raw=true) (PDF). If you're working on GeoTrellis as part of your job, you and your employer will need to download and sign this form. More details are in this FAQ.
+    [Corporate Contributor License Agreement](https://github.com/azavea/geotrellis/blob/ghpages/files/2012_04_04-GeoTrellis-Open-Source-Contributor-Agreement-Corporate.pdf?raw=true) (PDF). If you're working on GeoTrellis as part of your job, you and your employer will need to download and sign this form. More details are in this FAQ.
 
 2. Print out the CLA and sign it.
 
