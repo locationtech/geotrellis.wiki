@@ -1,11 +1,15 @@
 Welcome to the GeoTrellis wiki!
 
+If you are new to GeoTrellis, please take a look at our ["getting started" guide.](http://azavea.github.com/geotrellis/getting_started/GeoTrellis.html)
+
 ##
 * [GeoTrellis milestones and future work](https://github.com/azavea/geotrellis/wiki/GeoTrellis-milestones)
+* [ARG specification](https://github.com/azavea/geotrellis/wiki/ARG-Specification)
+* [Contributor agreement FAQ](https://github.com/azavea/geotrellis/wiki/Contributor-license-agreement-FAQ)
 
 ## Useful links:
 
-* [http://azavea.github.com/geotrellis/getting_started/GeoTrellis.html](Getting Started Guide)
+* [Getting Started Guide](Getting Started Guide)
 
 * [GeoTrellis Scaladoc](http://azavea.github.com/geotrellis/latest/api/)
 
