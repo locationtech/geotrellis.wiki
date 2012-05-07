@@ -86,6 +86,7 @@
 
 ### Rendering
 * Parallelize png rendering
+
 ## Past Milestones
 
 ### 0.6 (Agartha) 
