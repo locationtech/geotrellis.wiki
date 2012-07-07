@@ -9,7 +9,7 @@ If you are new to GeoTrellis, please take a look at our ["getting started" guide
 
 ## Useful links:
 
-* [Getting Started Guide](Getting Started Guide)
+* [Getting Started Guide](http://azavea.github.com/geotrellis/getting_started/GeoTrellis.html)
 
 * [GeoTrellis Scaladoc](http://azavea.github.com/geotrellis/latest/api/)
 
