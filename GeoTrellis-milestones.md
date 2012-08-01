@@ -1,9 +1,5 @@
 # GeoTrellis Milestones
 
-## 0.7 (Asgard)
-
-[See issues in github issue tracker.](https://github.com/azavea/geotrellis/issues?direction=desc&labels=&milestone=2&page=1&sort=created&state=open)
-
 ## 0.8 
 [See issues in github issue tracker.](https://github.com/azavea/geotrellis/issues?direction=desc&labels=&milestone=3&page=1&sort=created&state=open)
 
