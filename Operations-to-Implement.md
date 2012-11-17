@@ -1,0 +1,1 @@
+This is a list of operations that have been or shall be implemented in the GeoTrellis system.
