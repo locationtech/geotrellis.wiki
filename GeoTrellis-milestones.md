@@ -83,8 +83,11 @@
 ### Rendering
 * Parallelize png rendering
 
+### [Operations to be implemented](https://github.com/azavea/geotrellis/wiki/Operations-to-Implement)
+
 ## Past Milestones
 
 ### 0.6 (Agartha) 
 April, 2012
 Initial open source release.
+
