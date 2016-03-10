@@ -1,6 +1,6 @@
 Welcome to the GeoTrellis wiki!
 
-If you are new to GeoTrellis, please take a look at our ["getting started" guide.](http://azavea.github.com/geotrellis/getting_started/GeoTrellis.html)
+If you are new to GeoTrellis, please take a look at our ["getting started" guide.](http://geotrellis.io/introduction/getting-started/)
 
 ##
 * [GeoTrellis milestones and future work](https://github.com/geotrellis/geotrellis/wiki/GeoTrellis-milestones)
@@ -11,6 +11,6 @@ If you are new to GeoTrellis, please take a look at our ["getting started" guide
 
 * [Getting Started Guide](http://geotrellis.io/introduction/getting-started/)
 
-* [GeoTrellis Scaladoc](http://geotrellis.github.io/scaladocs/0.9/#package)
+* [GeoTrellis Scaladoc](http://geotrellis.github.io/scaladocs/latest/#geotrellis.package)
 
 * [Spatial Analysis Online](http://www.spatialanalysisonline.com/)
