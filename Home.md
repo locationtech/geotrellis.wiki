@@ -9,8 +9,8 @@ If you are new to GeoTrellis, please take a look at our ["getting started" guide
 
 ## Useful links:
 
-* [Getting Started Guide](http://azavea.github.com/geotrellis/getting_started/GeoTrellis.html)
+* [Getting Started Guide](http://geotrellis.io/introduction/getting-started/)
 
-* [GeoTrellis Scaladoc](http://azavea.github.com/geotrellis/latest/api/)
+* [GeoTrellis Scaladoc](http://geotrellis.github.io/scaladocs/0.9/#package)
 
 * [Spatial Analysis Online](http://www.spatialanalysisonline.com/)
