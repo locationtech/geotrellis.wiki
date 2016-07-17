@@ -1,3 +1,5 @@
+__DEPRECATED__
+
 The ARG (Azavea Raster Graphics) format is a simple way to encode raster data.
 
 ## Overview
