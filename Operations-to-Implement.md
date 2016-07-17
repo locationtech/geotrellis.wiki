@@ -1,3 +1,5 @@
+[IN NEED OF UPDATING - LIST AS OF 2012]
+
 This is a list of operations that have been, will be, and may or may not be implemented in the GeoTrellis system. The purpose is to have a central place to view the set of operations that could be implemented. It is a work in progress.
 
 ## Raster
