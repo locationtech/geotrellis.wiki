@@ -7,29 +7,19 @@ in addition to Apache and is generally accepted as reasonable within the open so
 
 ## I want to contribute. Do I need to sign anything to get started?
 
-Every contributor of non-trivial amounts of code (more than just a line or two) to GeoTrellis will
-be required to sign such a document. If somebody is unable to sign the document, their contribution
-(whether it be code, documentation or language translations) will not be accepted to the source code
-repository.
+Contributions to the project, no matter what kind, are always very welcome. Everyone who contributes code to GeoTrellis will be asked to sign the GeoTrellis and Eclipse Contributor License Agreements. We currently require both CLAs to be signed. The Eclipse CLA requires an Eclipse account and is signed electronically. The GeoTrellis CLA will be kept as a hard copy by Azavea, Inc.
 
-1. Download a copy of the CLA:
+Electronically sign the Eclipse Contributor License Agreement.
 
-    [Individual Contributor License Agreement](http://geotrellis.github.com/files/2012_04_04-GeoTrellis-Open-Source-Contributor-Agreement-Individual.pdf?raw=true) (PDF). If you're working on GeoTrellis as an individual, this is the form you should use. 
+Download a copy of the GeoTrellis Inidividual CLA, or the GeoTrellis Corporate CLA.
 
-    [Corporate Contributor License Agreement](http://geotrellis.github.com/files/2012_04_04-GeoTrellis-Open-Source-Contributor-Agreement-Corporate.pdf?raw=true) (PDF). If you're working on GeoTrellis as part of your job, you and your employer will need to download and sign this form. More details are in this FAQ.
+Sign the GeoTrellis CLA, either with PDF signing software or by printing out the CLA and hand signing.
 
-2. Print out the CLA and sign it.
+Send the GeoTrellis CLA to Azavea by one of:
 
-3. Send the CLA to Azavea by:
-
-    Scanning and emailing the document to cla -at- azavea -dot- com
-
-    Faxing a copy to +1-215-925-2600.
-
-    Mailing a hardcopy to:
-        Azavea
-        340 N 12th St, Suite 402
-        Philadelphia, PA 19107 U.S.A.
+Scanning and emailing the document to cla -at- azavea -dot- com
+Faxing a copy to +1-215-925-2600.
+Mailing a hardcopy to: Azavea, 990 Spring Garden Street, 5th Floor, Philadelphia, PA 19107 USA
 
 ## Why is a signed CLA required?
 
