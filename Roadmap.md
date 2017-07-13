@@ -111,7 +111,8 @@ The main focus is to support data science use case for GeoTrellis where the driv
     -   Pyramid: in a single shuffle step
     -   Reproject: avoid collect metadata after reprojection
     
-7. GeoTiff Layers: Support for storing GeoTrellis layers as and reading directly from [Cloud Optimized GeoTiffs](https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF) 
+7. GeoTiff Layers: Support for storing GeoTrellis layers as and reading directly from GeoTiffs
+    -   Includes support for [Cloud Optimized GeoTiffs](https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF) 
 
 8.  Batch Pipeline
 
