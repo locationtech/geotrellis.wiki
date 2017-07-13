@@ -110,21 +110,22 @@ The main focus is to support data science use case for GeoTrellis where the driv
     
     -   Pyramid: in a single shuffle step
     -   Reproject: avoid collect metadata after reprojection
-    -   GeoTiffRDD: match IO operations to segment layout
+    
+7. GeoTiff Layers: Support for storing GeoTrellis layers as and reading directly from [Cloud Optimized GeoTiffs](https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF) 
 
-7.  Batch Pipeline
+8.  Batch Pipeline
 
     <https://github.com/locationtech/geotrellis/blob/master/docs/architecture/005-etl-pipeline.rst>
 
-8.  Vector Tile updates
+9.  Vector Tile updates
 
     Bring vector tile class up to date with vector pipe development. Provide and document API for simple Vector/VectorTile/Raster workflows.
 
-9.  LiDAR Support
+10.  LiDAR Support
 
     Read and sort points from `.laz` files into Hadoop friendly formats. Generate elevation rasters from lidar point clouds through either IDW or Delaunay triangulation. Will result in `geotrellis.pdal` subproject.
 
-10. TensorFlow Integration
+11. TensorFlow Integration
 
     Use TensorFlow model to label a raster layer.
 
