@@ -27,17 +27,17 @@ This document is in progress while this note appears. Release schedule may chang
 
 ### Focus on ad hoc workflows
 
-There are two types of potential users for GeoTrellis those focused on application development and those focused on data analysis.
+There are two types of potential users for GeoTrellis: (1) those focused on application development and (2) those focused on data analysis.
 
 1.  Product Developers
 
-    Product developers create an application/system with GIS component. They are interested in modular and stable API, key features that solve the "hard" problem. This has been the primary focus for GeoTrellis development leading up to and 1.0.0 release.
+    Product developers create an application/system with a GIS component. They are interested in a modular and stable API, key features that solve the "hard" problem. This has been the primary focus for GeoTrellis development leading up to the 1.0.0 release.
 
 2.  Data Scientist
 
-    Data scientist is interested in extracting information from combining multiple datasets an ad-hoc analysis. Much of the effort to hit this use case has been through GeoPySpark but it relates to core goals of GeoTrellis.
+    Data scientist is interested in extracting information from combining multiple datasets through ad-hoc analysis. Much of the effort to hit this use case has been through GeoPySpark but it relates to core goals of GeoTrellis.
     
-    1.  Data science focus reaches wider audience than Spark/Scala application developers.
+    1.  Data science focus reaches a wider audience than Spark/Scala application developers.
     2.  Ad-hoc analysis puts more pressure on maturity and composability of the API, aiding all users.
     3.  Ad-hoc analysis more often deals with data that is heterogeneous in projection and resolution, exposing more performance problems.
     4.  Many important social questions, like measuring deforestation, impact of climate change on given area or industry are best handled through ad-hoc analysis.
