@@ -28,10 +28,10 @@ Band 4 Block=256x256 Type=Byte, ColorInterp=Undefined
 
 ## Tile a `GeoTiff`
 
-You can tile a  `GeoTiff with the following command:
+You can tile a  `GeoTiff` with the following command:
 
 ```
-gdal_translate -of GTiff -co "TILED=YES" int.tiff out.tiff
+gdal_translate -of GTiff -co "TILED=YES" in.tiff out.tiff
 ```
 
 ## Reference
