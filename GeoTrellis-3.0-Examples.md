@@ -14,6 +14,10 @@ val multiBandRaster: Option[Raster[MultibandTile]] =
 // Do whatever with the result!
 ```
 
+_Note: If you don't have [COG](https://www.cogeo.org/), the [[tiling of the GeoTiff|Tilling-a-GeoTiff]] may be really useful._
+
+
+
 ## Tile Mask with known Geometry
 
 ```scala
